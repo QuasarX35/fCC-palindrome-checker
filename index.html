@@ -12,9 +12,12 @@
     <title>Palindrome Checker</title>
 </head>
 
-<body>
+<body style="height: auto; min-height: 100vh; min-height: 100dvh">
+    <nav aria-label="Hub" style="align-self: stretch; padding: 12px 16px 0">
+        <a href="https://quasarx35.github.io/" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--primary); border-radius: 9px; color: var(--text); font-size: 1rem; text-decoration: none">← Home</a>
+    </nav>
     <h1>Palindrome Checker</h1>
-    <div class="main-box">
+    <div class="main-box" style="min-height: min(70vh, max(300px, 100vh - 235px))">
         <!-- https://stackoverflow.com/questions/3350247/how-to-prevent-form-from-being-submitted -->
         <form onsubmit="return checkInput(event)">
             <label for="text-input">Word Input</label>
